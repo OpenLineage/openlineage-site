@@ -151,8 +151,11 @@ implements <a href="OpenLineage.Builder.html" title="interface in io.openlineage
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#severity(java.lang.String)" class="member-name-link">severity</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;severity)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#success(java.lang.Boolean)" class="member-name-link">success</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;success)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#status(java.lang.String)" class="member-name-link">status</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;status)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#success(java.lang.Boolean)" class="member-name-link">success</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;success)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 </div>
 </div>
 </div>
@@ -202,7 +205,7 @@ implements <a href="OpenLineage.Builder.html" title="interface in io.openlineage
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder</a></span>&nbsp;<span class="element-name">success</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;success)</span></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>success</code> - Whether the test found issues: 'true' (no issues found), 'false' (issues found). Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
+<dd><code>success</code> - Whether the test found issues: 'true' (no issues found), 'false' (issues found, or unknown because the test could not be evaluated or was not executed; 'status' tells these apart when set). Producers that set 'status' set 'success' to 'true' only for 'pass'. Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dt>Returns:</dt>
 <dd>this</dd>
 </dl>
@@ -226,7 +229,7 @@ implements <a href="OpenLineage.Builder.html" title="interface in io.openlineage
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder</a></span>&nbsp;<span class="element-name">severity</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;severity)</span></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>severity</code> - The configured severity level of the assertion. Common values are 'error' (test failure blocks pipeline) or 'warn' (test failure produces warning only).</dd>
+<dd><code>severity</code> - The configured consequence of a test failure: 'error' (blocks pipeline execution) or 'warn' (produces a warning only, does not block). A test with severity 'warn' and status 'fail' means issues were found but execution continued.</dd>
 <dt>Returns:</dt>
 <dd>this</dd>
 </dl>
@@ -311,6 +314,18 @@ implements <a href="OpenLineage.Builder.html" title="interface in io.openlineage
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>params</code> - Arbitrary key-value pairs for assertion-specific inputs.</dd>
+<dt>Returns:</dt>
+<dd>this</dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="status(java.lang.String)">
+<h3>status</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsBuilder</a></span>&nbsp;<span class="element-name">status</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;status)</span></div>
+<dl class="notes">
+<dt>Parameters:</dt>
+<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'error' (unknown: the test could not be evaluated, e.g. its query failed), 'skip' (unknown: the test was not executed). Takes precedence over 'success' when set. Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dt>Returns:</dt>
 <dd>this</dd>
 </dl>

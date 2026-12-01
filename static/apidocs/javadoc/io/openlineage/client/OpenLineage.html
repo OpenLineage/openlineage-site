@@ -1553,7 +1553,7 @@ loadScripts(document, 'script');</script>
 <div class="block">Factory method for DataQualityAssertionsDatasetFacet</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertions.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertions</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#newDataQualityAssertionsDatasetFacetAssertions(java.lang.String,java.lang.Boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,io.openlineage.client.OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams)" class="member-name-link">newDataQualityAssertionsDatasetFacetAssertions</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;assertion,
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#newDataQualityAssertionsDatasetFacetAssertions(java.lang.String,java.lang.Boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,io.openlineage.client.OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams,java.lang.String)" class="member-name-link">newDataQualityAssertionsDatasetFacetAssertions</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;assertion,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;success,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;column,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;severity,
@@ -1563,7 +1563,8 @@ loadScripts(document, 'script');</script>
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;actual,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;content,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;contentType,
- <a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams</a>&nbsp;params)</code></div>
+ <a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams</a>&nbsp;params,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;status)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Factory method for DataQualityAssertionsDatasetFacetAssertions</div>
 </div>
@@ -6157,7 +6158,7 @@ loadScripts(document, 'script');</script>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>name</code> - Name identifying the test.</dd>
-<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'skip' (not executed). Independent of severity — a test can fail without blocking the pipeline when severity is 'warn'.</dd>
+<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'error' (unknown: the test could not be evaluated, e.g. its query failed), 'skip' (unknown: the test was not executed). Independent of severity — a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dd><code>severity</code> - The configured consequence of a test failure: 'error' (blocks pipeline execution) or 'warn' (produces a warning only, does not block). A test with severity 'warn' and status 'fail' means issues were found but execution continued.</dd>
 <dd><code>type</code> - Classification of the test, e.g. 'not_null', 'unique', 'row_count', 'freshness', 'custom_sql'.</dd>
 <dd><code>description</code> - Human-readable description of what the test checks.</dd>
@@ -6269,7 +6270,7 @@ loadScripts(document, 'script');</script>
 </section>
 </li>
 <li>
-<section class="detail" id="newDataQualityAssertionsDatasetFacetAssertions(java.lang.String,java.lang.Boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,io.openlineage.client.OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams)">
+<section class="detail" id="newDataQualityAssertionsDatasetFacetAssertions(java.lang.String,java.lang.Boolean,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,io.openlineage.client.OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams,java.lang.String)">
 <h3>newDataQualityAssertionsDatasetFacetAssertions</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertions.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertions</a></span>&nbsp;<span class="element-name">newDataQualityAssertionsDatasetFacetAssertions</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;assertion,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Boolean.html" title="class or interface in java.lang" class="external-link">Boolean</a>&nbsp;success,
@@ -6281,14 +6282,15 @@ loadScripts(document, 'script');</script>
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;actual,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;content,
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;contentType,
- <a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams</a>&nbsp;params)</span></div>
+ <a href="OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams.html" title="class in io.openlineage.client">OpenLineage.DataQualityAssertionsDatasetFacetAssertionsParams</a>&nbsp;params,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;status)</span></div>
 <div class="block">Factory method for DataQualityAssertionsDatasetFacetAssertions</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>assertion</code> - Classification of the test, e.g. 'not_null', 'unique', 'row_count', 'freshness', 'custom_sql'.</dd>
-<dd><code>success</code> - Whether the test found issues: 'true' (no issues found), 'false' (issues found). Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
+<dd><code>success</code> - Whether the test found issues: 'true' (no issues found), 'false' (issues found, or unknown because the test could not be evaluated or was not executed; 'status' tells these apart when set). Producers that set 'status' set 'success' to 'true' only for 'pass'. Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dd><code>column</code> - Column that test refers to. It should match the name provided in SchemaDatasetFacet. If column field is empty, then test refers to whole dataset.</dd>
-<dd><code>severity</code> - The configured severity level of the assertion. Common values are 'error' (test failure blocks pipeline) or 'warn' (test failure produces warning only).</dd>
+<dd><code>severity</code> - The configured consequence of a test failure: 'error' (blocks pipeline execution) or 'warn' (produces a warning only, does not block). A test with severity 'warn' and status 'fail' means issues were found but execution continued.</dd>
 <dd><code>name</code> - Name identifying the test.</dd>
 <dd><code>description</code> - Human-readable description of what the assertion checks.</dd>
 <dd><code>expected</code> - The expected value or threshold for the assertion, serialized as a string.</dd>
@@ -6296,6 +6298,7 @@ loadScripts(document, 'script');</script>
 <dd><code>content</code> - The assertion body, e.g. a SQL query or expression.</dd>
 <dd><code>contentType</code> - The format of the content field, allowing consumers to interpret or filter assertion content. Common values include 'sql', 'json', 'expression'.</dd>
 <dd><code>params</code> - Arbitrary key-value pairs for assertion-specific inputs.</dd>
+<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'error' (unknown: the test could not be evaluated, e.g. its query failed), 'skip' (unknown: the test was not executed). Takes precedence over 'success' when set. Independent of severity - a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dt>Returns:</dt>
 <dd>DataQualityAssertionsDatasetFacetAssertions</dd>
 </dl>

@@ -199,7 +199,7 @@ implements <a href="OpenLineage.Builder.html" title="interface in io.openlineage
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="OpenLineage.TestExecutionBuilder.html" title="class in io.openlineage.client">OpenLineage.TestExecutionBuilder</a></span>&nbsp;<span class="element-name">status</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;status)</span></div>
 <dl class="notes">
 <dt>Parameters:</dt>
-<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'skip' (not executed). Independent of severity — a test can fail without blocking the pipeline when severity is 'warn'.</dd>
+<dd><code>status</code> - Whether the test found issues: 'pass' (no issues found), 'fail' (issues found), 'error' (unknown: the test could not be evaluated, e.g. its query failed), 'skip' (unknown: the test was not executed). Independent of severity — a test can fail without blocking the pipeline when severity is 'warn'.</dd>
 <dt>Returns:</dt>
 <dd>this</dd>
 </dl>
