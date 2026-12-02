@@ -112,15 +112,18 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <div class="col-first odd-row-color"><code>protected <a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#jobConfig" class="member-name-link">jobConfig</a></code></div>
 <div class="col-last odd-row-color">&nbsp;</div>
-<div class="col-first even-row-color"><code>protected <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
-<div class="col-second even-row-color"><code><a href="#metricsConfig" class="member-name-link">metricsConfig</a></code></div>
+<div class="col-first even-row-color"><code>protected <a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a></code></div>
+<div class="col-second even-row-color"><code><a href="#lineageConfig" class="member-name-link">lineageConfig</a></code></div>
 <div class="col-last even-row-color">&nbsp;</div>
-<div class="col-first odd-row-color"><code>protected <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a></code></div>
-<div class="col-second odd-row-color"><code><a href="#runConfig" class="member-name-link">runConfig</a></code></div>
+<div class="col-first odd-row-color"><code>protected <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
+<div class="col-second odd-row-color"><code><a href="#metricsConfig" class="member-name-link">metricsConfig</a></code></div>
 <div class="col-last odd-row-color">&nbsp;</div>
-<div class="col-first even-row-color"><code>protected <a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a></code></div>
-<div class="col-second even-row-color"><code><a href="#transportConfig" class="member-name-link">transportConfig</a></code></div>
+<div class="col-first even-row-color"><code>protected <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a></code></div>
+<div class="col-second even-row-color"><code><a href="#runConfig" class="member-name-link">runConfig</a></code></div>
 <div class="col-last even-row-color">&nbsp;</div>
+<div class="col-first odd-row-color"><code>protected <a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a></code></div>
+<div class="col-second odd-row-color"><code><a href="#transportConfig" class="member-name-link">transportConfig</a></code></div>
+<div class="col-last odd-row-color">&nbsp;</div>
 </div>
 </section>
 </li>
@@ -141,7 +144,18 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;metricsConfig,
  <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a>&nbsp;runConfig,
  <a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig)</code></div>
-<div class="col-last odd-row-color">&nbsp;</div>
+<div class="col-last odd-row-color">
+<div class="block">Preserves the existing constructor used by integration-specific configuration classes.</div>
+</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(io.openlineage.client.transports.TransportConfig,io.openlineage.client.transports.FacetsConfig,io.openlineage.client.dataset.DatasetConfig,io.openlineage.client.circuitBreaker.CircuitBreakerConfig,java.util.Map,io.openlineage.client.run.RunConfig,io.openlineage.client.job.JobConfig,io.openlineage.client.LineageConfig)" class="member-name-link">OpenLineageConfig</a><wbr>(<a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a>&nbsp;transportConfig,
+ <a href="transports/FacetsConfig.html" title="class in io.openlineage.client.transports">FacetsConfig</a>&nbsp;facetsConfig,
+ <a href="dataset/DatasetConfig.html" title="class in io.openlineage.client.dataset">DatasetConfig</a>&nbsp;datasetConfig,
+ <a href="circuitBreaker/CircuitBreakerConfig.html" title="interface in io.openlineage.client.circuitBreaker">CircuitBreakerConfig</a>&nbsp;circuitBreaker,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;metricsConfig,
+ <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a>&nbsp;runConfig,
+ <a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig,
+ <a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a>&nbsp;lineageConfig)</code></div>
+<div class="col-last even-row-color">&nbsp;</div>
 </div>
 </section>
 </li>
@@ -168,31 +182,37 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getJobConfig()" class="member-name-link">getJobConfig</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMetricsConfig()" class="member-name-link">getMetricsConfig</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getLineageConfig()" class="member-name-link">getLineageConfig</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getRunConfig()" class="member-name-link">getRunConfig</a>()</code></div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getMetricsConfig()" class="member-name-link">getMetricsConfig</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a></code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getTransportConfig()" class="member-name-link">getTransportConfig</a>()</code></div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getRunConfig()" class="member-name-link">getRunConfig</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
-<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="OpenLineageConfig.html" title="class in io.openlineage.client">OpenLineageConfig</a></code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#mergeWithNonNull(io.openlineage.client.OpenLineageConfig)" class="member-name-link">mergeWithNonNull</a><wbr>(<a href="OpenLineageConfig.html" title="class in io.openlineage.client">OpenLineageConfig</a>&nbsp;other)</code></div>
-<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a></code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getTransportConfig()" class="member-name-link">getTransportConfig</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="OpenLineageConfig.html" title="class in io.openlineage.client">OpenLineageConfig</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#mergeWithNonNull(io.openlineage.client.OpenLineageConfig)" class="member-name-link">mergeWithNonNull</a><wbr>(<a href="OpenLineageConfig.html" title="class in io.openlineage.client">OpenLineageConfig</a>&nbsp;other)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
 <div class="block">Overwrites existing object with properties of other config entries whenever they're present.</div>
 </div>
-<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCircuitBreaker(io.openlineage.client.circuitBreaker.CircuitBreakerConfig)" class="member-name-link">setCircuitBreaker</a><wbr>(<a href="circuitBreaker/CircuitBreakerConfig.html" title="interface in io.openlineage.client.circuitBreaker">CircuitBreakerConfig</a>&nbsp;circuitBreaker)</code></div>
-<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDatasetConfig(io.openlineage.client.dataset.DatasetConfig)" class="member-name-link">setDatasetConfig</a><wbr>(<a href="dataset/DatasetConfig.html" title="class in io.openlineage.client.dataset">DatasetConfig</a>&nbsp;datasetConfig)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setCircuitBreaker(io.openlineage.client.circuitBreaker.CircuitBreakerConfig)" class="member-name-link">setCircuitBreaker</a><wbr>(<a href="circuitBreaker/CircuitBreakerConfig.html" title="interface in io.openlineage.client.circuitBreaker">CircuitBreakerConfig</a>&nbsp;circuitBreaker)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setFacetsConfig(io.openlineage.client.transports.FacetsConfig)" class="member-name-link">setFacetsConfig</a><wbr>(<a href="transports/FacetsConfig.html" title="class in io.openlineage.client.transports">FacetsConfig</a>&nbsp;facetsConfig)</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setDatasetConfig(io.openlineage.client.dataset.DatasetConfig)" class="member-name-link">setDatasetConfig</a><wbr>(<a href="dataset/DatasetConfig.html" title="class in io.openlineage.client.dataset">DatasetConfig</a>&nbsp;datasetConfig)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
-<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setJobConfig(io.openlineage.client.job.JobConfig)" class="member-name-link">setJobConfig</a><wbr>(<a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig)</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setFacetsConfig(io.openlineage.client.transports.FacetsConfig)" class="member-name-link">setFacetsConfig</a><wbr>(<a href="transports/FacetsConfig.html" title="class in io.openlineage.client.transports">FacetsConfig</a>&nbsp;facetsConfig)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setJobConfig(io.openlineage.client.job.JobConfig)" class="member-name-link">setJobConfig</a><wbr>(<a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setLineageConfig(io.openlineage.client.LineageConfig)" class="member-name-link">setLineageConfig</a><wbr>(<a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a>&nbsp;lineageConfig)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#setMetricsConfig(java.util.Map)" class="member-name-link">setMetricsConfig</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;metricsConfig)</code></div>
@@ -268,6 +288,12 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type"><a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a></span>&nbsp;<span class="element-name">jobConfig</span></div>
 </section>
 </li>
+<li>
+<section class="detail" id="lineageConfig">
+<h3>lineageConfig</h3>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="return-type"><a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a></span>&nbsp;<span class="element-name">lineageConfig</span></div>
+</section>
+</li>
 </ul>
 </section>
 </li>
@@ -276,12 +302,6 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <section class="constructor-details" id="constructor-detail">
 <h2>Constructor Details</h2>
 <ul class="member-list">
-<li>
-<section class="detail" id="&lt;init&gt;()">
-<h3>OpenLineageConfig</h3>
-<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">OpenLineageConfig</span>()</div>
-</section>
-</li>
 <li>
 <section class="detail" id="&lt;init&gt;(io.openlineage.client.transports.TransportConfig,io.openlineage.client.transports.FacetsConfig,io.openlineage.client.dataset.DatasetConfig,io.openlineage.client.circuitBreaker.CircuitBreakerConfig,java.util.Map,io.openlineage.client.run.RunConfig,io.openlineage.client.job.JobConfig)">
 <h3>OpenLineageConfig</h3>
@@ -292,6 +312,26 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
  <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;metricsConfig,
  <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a>&nbsp;runConfig,
  <a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig)</span></div>
+<div class="block">Preserves the existing constructor used by integration-specific configuration classes.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(io.openlineage.client.transports.TransportConfig,io.openlineage.client.transports.FacetsConfig,io.openlineage.client.dataset.DatasetConfig,io.openlineage.client.circuitBreaker.CircuitBreakerConfig,java.util.Map,io.openlineage.client.run.RunConfig,io.openlineage.client.job.JobConfig,io.openlineage.client.LineageConfig)">
+<h3>OpenLineageConfig</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">OpenLineageConfig</span><wbr><span class="parameters">(<a href="transports/TransportConfig.html" title="interface in io.openlineage.client.transports">TransportConfig</a>&nbsp;transportConfig,
+ <a href="transports/FacetsConfig.html" title="class in io.openlineage.client.transports">FacetsConfig</a>&nbsp;facetsConfig,
+ <a href="dataset/DatasetConfig.html" title="class in io.openlineage.client.dataset">DatasetConfig</a>&nbsp;datasetConfig,
+ <a href="circuitBreaker/CircuitBreakerConfig.html" title="interface in io.openlineage.client.circuitBreaker">CircuitBreakerConfig</a>&nbsp;circuitBreaker,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;metricsConfig,
+ <a href="run/RunConfig.html" title="class in io.openlineage.client.run">RunConfig</a>&nbsp;runConfig,
+ <a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig,
+ <a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a>&nbsp;lineageConfig)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;()">
+<h3>OpenLineageConfig</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">OpenLineageConfig</span>()</div>
 </section>
 </li>
 </ul>
@@ -302,6 +342,12 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <section class="method-details" id="method-detail">
 <h2>Method Details</h2>
 <ul class="member-list">
+<li>
+<section class="detail" id="getLineageConfig()">
+<h3>getLineageConfig</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a></span>&nbsp;<span class="element-name">getLineageConfig</span>()</div>
+</section>
+</li>
 <li>
 <section class="detail" id="mergeWithNonNull(io.openlineage.client.OpenLineageConfig)">
 <h3>mergeWithNonNull</h3>
@@ -399,6 +445,12 @@ implements <a href="MergeConfig.html" title="interface in io.openlineage.client"
 <section class="detail" id="setJobConfig(io.openlineage.client.job.JobConfig)">
 <h3>setJobConfig</h3>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setJobConfig</span><wbr><span class="parameters">(<a href="job/JobConfig.html" title="class in io.openlineage.client.job">JobConfig</a>&nbsp;jobConfig)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="setLineageConfig(io.openlineage.client.LineageConfig)">
+<h3>setLineageConfig</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">setLineageConfig</span><wbr><span class="parameters">(<a href="LineageConfig.html" title="class in io.openlineage.client">LineageConfig</a>&nbsp;lineageConfig)</span></div>
 </section>
 </li>
 <li>
