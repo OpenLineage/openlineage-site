@@ -4,9 +4,10 @@ title: Producer Summary
 ---
 
 ## Facets
-|  Component (Version) |catalog|columnLineage|dataSource|dbt_node|dbt_run|dbt_version|environment-properties|gcp_dataproc|gcp_lineage|jobType|outputStatistics|parent|processing_engine|run_event|schema|spark_properties|sql|storage|
-|----------------------|-------|-------------|----------|--------|-------|-----------|----------------------|------------|-----------|-------|----------------|------|-----------------|---------|------|----------------|---|-------|
-|Spark Dataproc (3.1.3)|   -   |      +      |     +    |    -   |   -   |     -     |           -          |      +     |     +     |   +   |        -       |   +  |        +        |    +    |   +  |        +       | - |   -   |
-|Spark Dataproc (3.5.1)|   +   |      +      |     +    |    -   |   -   |     -     |           +          |      +     |     +     |   +   |        +       |   +  |        +        |    +    |   +  |        +       | - |   +   |
-|Spark Dataproc (3.3.2)|   -   |      +      |     +    |    -   |   -   |     -     |           -          |      +     |     +     |   +   |        -       |   +  |        +        |    +    |   +  |        +       | - |   -   |
+|  Component (Version) |catalog|columnLineage|dataSource|dbt_node|dbt_run|dbt_version|environment-properties|gcp_dataproc|gcp_lineage|hive_properties|hive_query|hive_session|jobType|outputStatistics|parent|processing_engine|run_event|schema|spark_properties|sql|storage|symlinks|
+|----------------------|-------|-------------|----------|--------|-------|-----------|----------------------|------------|-----------|---------------|----------|------------|-------|----------------|------|-----------------|---------|------|----------------|---|-------|--------|
+|Spark Dataproc (3.1.3)|   -   |      +      |     +    |    -   |   -   |     -     |           -          |      +     |     +     |       -       |     -    |      -     |   +   |        -       |   +  |        +        |    +    |   +  |        +       | - |   -   |    -   |
+|Spark Dataproc (3.5.1)|   +   |      +      |     +    |    -   |   -   |     -     |           +          |      +     |     +     |       -       |     -    |      -     |   +   |        +       |   +  |        +        |    +    |   +  |        +       | - |   +   |    -   |
+|Spark Dataproc (3.3.2)|   -   |      +      |     +    |    -   |   -   |     -     |           -          |      +     |     +     |       -       |     -    |      -     |   +   |        -       |   +  |        +        |    +    |   +  |        +       | - |   -   |    -   |
+| Hive Dataproc (3.1.3)|   -   |      +      |     -    |    -   |   -   |     -     |           -          |      -     |     -     |       +       |     +    |      +     |   -   |        -       |   -  |        +        |    +    |   +  |        -       | + |   -   |    +   |
 
