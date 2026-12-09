@@ -198,14 +198,18 @@ F&gt;&nbsp;T</code></div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static com.fasterxml.jackson.databind.ObjectMapper</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#newObjectMapper()" class="member-name-link">newObjectMapper</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static com.fasterxml.jackson.databind.ObjectMapper</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#newObjectMapper(com.fasterxml.jackson.core.JsonFactory)" class="member-name-link">newObjectMapper</a><wbr>(com.fasterxml.jackson.core.JsonFactory&nbsp;jsonFactory)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="OpenLineage.RunEvent.html" title="class in io.openlineage.client">OpenLineage.RunEvent</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#runEventFromJson(java.lang.String)" class="member-name-link">runEventFromJson</a><wbr>(@NonNull <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;json)</code></div>
@@ -258,8 +262,10 @@ F&gt;&nbsp;T</code></div>
 <section class="detail" id="newObjectMapper()">
 <h3>newObjectMapper</h3>
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">com.fasterxml.jackson.databind.ObjectMapper</span>&nbsp;<span class="element-name">newObjectMapper</span>()</div>
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>A configured <code>ObjectMapper</code> instance.</dd>
@@ -270,8 +276,10 @@ F&gt;&nbsp;T</code></div>
 <section class="detail" id="newObjectMapper(com.fasterxml.jackson.core.JsonFactory)">
 <h3>newObjectMapper</h3>
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">com.fasterxml.jackson.databind.ObjectMapper</span>&nbsp;<span class="element-name">newObjectMapper</span><wbr><span class="parameters">(com.fasterxml.jackson.core.JsonFactory&nbsp;jsonFactory)</span></div>
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>jsonFactory</code> - JsonFactory</dd>

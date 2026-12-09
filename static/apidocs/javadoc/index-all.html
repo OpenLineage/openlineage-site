@@ -6196,13 +6196,17 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="io/openlineage/client/OpenLineageClientUtils.html#newObjectMapper()" class="member-name-link">newObjectMapper()</a> - Static method in class io.openlineage.client.<a href="io/openlineage/client/OpenLineageClientUtils.html" title="class in io.openlineage.client">OpenLineageClientUtils</a></dt>
 <dd>
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 </dd>
 <dt><a href="io/openlineage/client/OpenLineageClientUtils.html#newObjectMapper(com.fasterxml.jackson.core.JsonFactory)" class="member-name-link">newObjectMapper(JsonFactory)</a> - Static method in class io.openlineage.client.<a href="io/openlineage/client/OpenLineageClientUtils.html" title="class in io.openlineage.client">OpenLineageClientUtils</a></dt>
 <dd>
-<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime,
- including settings to ignore unknown properties and to not write dates as timestamps.</div>
+<div class="block">Creates a new <code>ObjectMapper</code> instance configured with modules for JDK8 and JavaTime (and
+ optionally Blackbird when available on the classpath and not disabled via <code>
+ OPENLINEAGE_BLACKBIRD_DISABLED</code>), including settings to ignore unknown properties and to not
+ write dates as timestamps.</div>
 </dd>
 <dt><a href="io/openlineage/client/OpenLineage.html#newOutputDataset(java.lang.String,java.lang.String,io.openlineage.client.OpenLineage.DatasetFacets,io.openlineage.client.OpenLineage.OutputDatasetOutputFacets)" class="member-name-link">newOutputDataset(String, String, OpenLineage.DatasetFacets, OpenLineage.OutputDatasetOutputFacets)</a> - Method in class io.openlineage.client.<a href="io/openlineage/client/OpenLineage.html" title="class in io.openlineage.client">OpenLineage</a></dt>
 <dd>
