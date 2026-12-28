@@ -119,6 +119,13 @@ loadScripts(document, 'script');</script>
 <div class="col-constructor-name odd-row-color"><code><a href="#%3Cinit%3E(org.apache.hc.client5.http.impl.classic.CloseableHttpClient,io.openlineage.client.transports.HttpConfig)" class="member-name-link">HttpTransport</a><wbr>(@NonNull org.apache.hc.client5.http.impl.classic.CloseableHttpClient&nbsp;httpClient,
  @NonNull <a href="HttpConfig.html" title="class in io.openlineage.client.transports">HttpConfig</a>&nbsp;httpConfig)</code></div>
 <div class="col-last odd-row-color">&nbsp;</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(org.apache.hc.client5.http.impl.classic.CloseableHttpClient,io.openlineage.client.transports.HttpConfig,org.apache.hc.client5.http.config.RequestConfig)" class="member-name-link">HttpTransport</a><wbr>(@NonNull org.apache.hc.client5.http.impl.classic.CloseableHttpClient&nbsp;httpClient,
+ @NonNull <a href="HttpConfig.html" title="class in io.openlineage.client.transports">HttpConfig</a>&nbsp;httpConfig,
+ @NonNull org.apache.hc.client5.http.config.RequestConfig&nbsp;clientRequestConfig)</code></div>
+<div class="col-last even-row-color">
+<div class="block">Use this overload when an injected client wraps another client and does not expose its default
+ <code>RequestConfig</code>.</div>
+</div>
 </div>
 </section>
 </li>
@@ -185,6 +192,21 @@ loadScripts(document, 'script');</script>
  @NonNull org.apache.hc.client5.http.impl.classic.CloseableHttpClient&nbsp;httpClient,
  @NonNull
  @NonNull <a href="HttpConfig.html" title="class in io.openlineage.client.transports">HttpConfig</a>&nbsp;httpConfig)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="&lt;init&gt;(org.apache.hc.client5.http.impl.classic.CloseableHttpClient,io.openlineage.client.transports.HttpConfig,org.apache.hc.client5.http.config.RequestConfig)">
+<h3>HttpTransport</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">HttpTransport</span><wbr><span class="parameters">(@NonNull
+ @NonNull org.apache.hc.client5.http.impl.classic.CloseableHttpClient&nbsp;httpClient,
+ @NonNull
+ @NonNull <a href="HttpConfig.html" title="class in io.openlineage.client.transports">HttpConfig</a>&nbsp;httpConfig,
+ @NonNull
+ @NonNull org.apache.hc.client5.http.config.RequestConfig&nbsp;clientRequestConfig)</span></div>
+<div class="block">Use this overload when an injected client wraps another client and does not expose its default
+ <code>RequestConfig</code>. Pass the wrapped client's config to preserve its request settings and to
+ have this transport disable redirect handling for the event POST. Without it, the wrapped
+ client's own defaults apply, including its redirect handling.</div>
 </section>
 </li>
 </ul>
